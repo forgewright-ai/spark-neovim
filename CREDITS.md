@@ -6,7 +6,7 @@ The plugin's own code is MIT (`LICENSE`).
   in; it embeds LuaJIT, which runs it.
 - Lua -- https://www.lua.org -- MIT, (c) Lua.org, PUC-Rio. The plugin is
   written in it; nothing of Lua's is shipped here.
-- spark -- https://github.com/forgewright-ai/spark -- MIT. The verb this
+- spark -- https://github.com/forgewright-ai/sk -- MIT. The verb this
   plugin calls (`spark edit`).
 
 Built with Claude.
