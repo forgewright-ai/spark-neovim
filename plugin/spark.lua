@@ -8,4 +8,4 @@ if vim.fn.has("nvim-0.9") ~= 1 then return end
 
 vim.api.nvim_create_user_command("Spark", function(opts)
     require("spark").command(opts)
-end, { nargs = "*", range = true, desc = "spark> without the prompt" })
+end, { nargs = "*", range = true, desc = "sk> without the prompt" })

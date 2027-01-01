@@ -1,7 +1,7 @@
-local VERSION = "1.0.2"
+local VERSION = "1.0.3"
 
 -- spark/init.lua -- spark in neovim (the second smart tool). One key opens
--- the `spark> ` prompt; Enter alone completes at the cursor, words rewrite
+-- the `sk> ` prompt; Enter alone completes at the cursor, words rewrite
 -- the selection (or the whole file when nothing is selected), `? words`
 -- asks in a pane on the right, `?` alone reviews, `?? words` goes on in the
 -- newest pane's thread. Every run is one call to `spark edit` (contract 10)
@@ -721,7 +721,7 @@ function M.prompt()
     if sel ~= nil then
         api.nvim_feedkeys(api.nvim_replace_termcodes("<Esc>", true, false, true), "nx", false)
     end
-    local fine, resp = pcall(vim.fn.input, { prompt = "spark> ", cancelreturn = "\1" })
+    local fine, resp = pcall(vim.fn.input, { prompt = "sk> ", cancelreturn = "\1" })
     notice("")
     if not fine or resp == "\1" then return end
     run(bp, resp, sel)

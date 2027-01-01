@@ -1,7 +1,7 @@
 # spark-neovim -- spark inside neovim
 
 spark (https://spark.forgewright.ai) is your own AI on your own machine;
-this plugin puts it under one key in neovim. The key opens the `spark> `
+this plugin puts it under one key in neovim. The key opens the `sk> `
 prompt; what you type there decides what happens:
 
     (nothing) Enter    complete at the cursor
